@@ -1,0 +1,142 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6ff;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+
+header {
+  background: #2c6bed;
+  color: white;
+  padding: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* CONTAINER */
+
+.container {
+  margin-top: 40px;
+}
+
+/* INPUT */
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 200px;
+}
+
+/* BUTTON */
+
+button {
+  padding: 10px 20px;
+  background: #2c6bed;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b4fd0;
+}
+
+/* MENU DASHBOARD */
+
+.menu {
+  margin-top: 40px;
+}
+
+.menu a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background: #2c6bed;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: #1b4fd0;
+}
+
+/* TABLE */
+
+table {
+  margin: auto;
+  margin-top: 30px;
+  border-collapse: collapse;
+  width: 60%;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+th {
+  background: #2c6bed;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+/* CARD DASHBOARD */
+
+.card {
+  background: white;
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  line-height: 28px;
+}
+
+/* STATUS WARNA */
+
+.teridentifikasi {
+  color: green;
+  font-weight: bold;
+}
+
+.verifikasi {
+  color: orange;
+  font-weight: bold;
+}
+
+.tidak {
+  color: red;
+  font-weight: bold;
+}
+
+/* SEARCH BOX */
+
+#search {
+  width: 220px;
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVE BIAR RAPI DI LAYAR KECIL */
+
+@media screen and (max-width: 768px) {
+  table {
+    width: 90%;
+  }
+
+  input {
+    width: 80%;
+  }
+
+  .card {
+    width: 80%;
+  }
+}
